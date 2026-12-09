@@ -71,6 +71,9 @@
     display: inline-block; background: var(--sunny); color: var(--ink); border-radius: 999px;
     padding: 2px 12px; font-size: 14px; font-weight: 700; margin-top: 4px;
   }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; }
+  a.badge.live { background: var(--mint); color: #fff; text-decoration: none; box-shadow: 0 3px 0 #2BB97C; }
+  a.badge.live:hover { background: #2BB97C; }
   ul.features { list-style: none; padding: 0; margin: 12px 0; }
   ul.features li { position: relative; padding-left: 28px; margin: 6px 0; }
   ul.features li::before {
@@ -152,7 +155,10 @@
           <img src="/img/colorly_icon.png" width="72" height="72" alt="Colorly app icon">
           <div>
             <h3>Colorly: Swipe to Color</h3>
-            <span class="badge">Coming soon to Google Play</span>
+            <div class="badges">
+              <a class="badge live" href="https://apps.apple.com/us/app/colorly-swipe-to-color/id6839834214">Available on the App Store</a>
+              <span class="badge">Coming soon to Google Play</span>
+            </div>
           </div>
         </div>
         <p>Relaxing color by number with one smooth swipe. Pick a color, glide your finger across the picture and watch it fill with color. No tapping and no tiny brushes.</p>
@@ -172,6 +178,7 @@
           <img src="/img/shot6.jpg" width="540" height="960" loading="lazy" alt="Gallery of finished pictures">
         </div>
         <div class="game-links">
+          <a class="btn primary" href="https://apps.apple.com/us/app/colorly-swipe-to-color/id6839834214">Get it on the App Store</a>
           <a class="btn" href="https://legal.siloamstudios.dev/colorly/support/">Support</a>
           <a class="btn" href="https://legal.siloamstudios.dev/colorly/privacy/">Privacy Policy</a>
         </div>
